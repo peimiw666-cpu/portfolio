@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Digital Portfolio | VNU1001</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#trang-chu">★ My Portfolio</a>
+  <button id="menuBtn" aria-label="Mở menu">☰</button>
+  <nav id="nav"></nav>
+</header>
+<div id="tools">
+  <button data-act="edit">✎ Edit mode</button>
+  <button data-act="save">Lưu</button>
+  <button data-act="preview">Xem trước</button>
+  <button data-act="publish">Xuất bản</button>
+  <button data-act="export">Xuất dữ liệu</button>
+  <button data-act="import">Nhập dữ liệu</button>
+  <button data-act="reset">Bỏ bản nháp</button>
+  <button data-act="theme">☾ / ☀</button>
+  <input type="file" id="importFile" accept=".json" hidden>
+</div>
+<div id="snow" aria-hidden="true"></div>
+<main id="app"></main>
+<dialog id="box"><img alt="Ảnh phóng to"><button>Đóng</button></dialog>
+<div id="toast" role="status"></div>
+<!-- published.js: thay bằng tệp tải về từ nút "Xuất bản" -->
+<script src="js/content.js"></script>
+<script src="js/published.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
